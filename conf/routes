@@ -13,7 +13,7 @@ GET     /logout                                 Secure.logout
 GET     /register                               PublicContentBase.register
 POST    /register                               PublicContentBase.processRegister
 GET     /registerComplete                       PublicContentBase.registerComplete
-GET     /api/QPEGLSDSfasdflqed                  Api.removeAllUsers
+POST    /api/removeAll                          Api.removeAllUsers
 
 # Ignore favicon requests
 GET     /favicon.ico                            404
@@ -22,4 +22,4 @@ GET     /favicon.ico                            404
 GET     /public/                                staticDir:public
 
 # Catch all
-*       /{controller}/{action}                  {controller}.{action}
+# *       /{controller}/{action}                  {controller}.{action}
